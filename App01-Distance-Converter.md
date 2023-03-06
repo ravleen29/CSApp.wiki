@@ -9,6 +9,9 @@ The Application is designed to convert from one unit to another allowing option 
 # UML design 
 Activity diagram: 
 ![UML 2](https://user-images.githubusercontent.com/114485306/223060753-61a77c59-f19a-4ff2-9d57-304cafccd5c6.png)
+Class Diagram 
+
+<img width="327" alt="2023-03-06 (3)" src="https://user-images.githubusercontent.com/114485306/223081109-3cb257c1-3b8d-45b7-bd9e-83eed1fbb054.png">
 
 # Screen Shots
 1. Test 01
