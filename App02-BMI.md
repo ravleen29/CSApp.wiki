@@ -19,8 +19,12 @@ The Application is designed to calculate BMI (Body Mass Index) with the help of 
 <img width="962" alt="2023-03-03 (7)" src="https://user-images.githubusercontent.com/114485306/223083195-a5965581-387e-41a8-8c4f-c9c097c3d07b.png">
 
 # Feature testing 
-  Black Box Testing
-  Invalid black Box 
+  1. Black Box Testing
+ 
+<img width="315" alt="2023-03-06 (13)" src="https://user-images.githubusercontent.com/114485306/223101637-c2d896b1-1b16-4b33-b790-2bcd96002e9e.png">
+<img width="307" alt="2023-03-06 (15)" src="https://user-images.githubusercontent.com/114485306/223102214-72f5efca-73ed-473c-bd68-10b0a8e62f2b.png">
+
+
 					
 > BMI Chart used for Black box testing.
 ![BMI_CHART](https://user-images.githubusercontent.com/114485306/223084919-b124f7ad-fe5e-4660-b90a-47554cc5b3df.jpg)
