@@ -8,6 +8,8 @@ The Application is designed to calculate BMI (Body Mass Index) with the help of 
 4.	And tells if the user is overweight or underweight in accordance with WHO weight status.
 # UML design 
  Activity diagram: 
+![UML3](https://user-images.githubusercontent.com/114485306/223064911-c0341f3f-9961-4e24-a954-062a5f8142ff.jpg)
+
  Class Diagram:
 
 # Screen Shots
