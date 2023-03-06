@@ -26,6 +26,8 @@ Activity diagram:
 5. Test 06
 <img width="962" alt="2023-03-03 (5)" src="https://user-images.githubusercontent.com/114485306/223077346-73b7e4be-6d7b-4226-a1bb-ff5abdc0f80e.png">
 
+6. Exception
+<img width="962" alt="2023-03-06" src="https://user-images.githubusercontent.com/114485306/223079242-a7329d5e-136b-44ca-bba7-e24547599092.png">
 
 
 # Feature testing 
