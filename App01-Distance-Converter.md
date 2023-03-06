@@ -8,8 +8,11 @@ The Application is designed to convert from one unit to another allowing option 
 4.	Throws an exception if wrong choice is provided.
 # UML design 
 Activity diagram: 
+![UML 2](https://user-images.githubusercontent.com/114485306/223060753-61a77c59-f19a-4ff2-9d57-304cafccd5c6.png)
+
 Class Diagram:
 # Screen Shots
+
 
 # Feature testing 
 Black Box Testing
