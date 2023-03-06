@@ -7,7 +7,7 @@ The Application is designed to calculate BMI (Body Mass Index) with the help of 
 3.	Gives an output for each conversion.
 4.	And tells if the user is overweight or underweight in accordance with WHO weight status.
 # UML design 
- 1. Activity diagram: 
+  1. Activity diagram: 
 ![UML3](https://user-images.githubusercontent.com/114485306/223064911-c0341f3f-9961-4e24-a954-062a5f8142ff.jpg)
 
  2. Class Diagram:
@@ -22,8 +22,14 @@ The Application is designed to calculate BMI (Body Mass Index) with the help of 
   Black Box Testing
   Invalid black Box 
 					
-					
-					
+> BMI Chart used for Black box testing.
+![BMI_CHART](https://user-images.githubusercontent.com/114485306/223084919-b124f7ad-fe5e-4660-b90a-47554cc5b3df.jpg)
+			
 					
 
 # Evaluation
+1. Only conversion is done 
+2. WHO status is displayed with each output. 
+3. No extra features added.
+4. Web development can be done.
+5. Mobile application can be made.
