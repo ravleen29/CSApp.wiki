@@ -12,7 +12,11 @@ This application allows users to input values to make a list of ten students. Th
 
 
 # Design
-1. Class Diagram
+1. Use Case Diagram
+
+<img width="657" alt="2023-03-16 (7)" src="https://user-images.githubusercontent.com/114485306/225747725-0ed654db-f642-416c-afa8-836e39e601e2.png">
+
+2. Class Diagram
 
 <img width="406" alt="2023-03-16 (4)" src="https://user-images.githubusercontent.com/114485306/225730337-e4452560-3d8f-4b59-84ca-f9d0dabb675e.png">
 
