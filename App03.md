@@ -17,5 +17,13 @@ This application allows users to input values to make a list of ten students. Th
 <img width="406" alt="2023-03-16 (4)" src="https://user-images.githubusercontent.com/114485306/225730337-e4452560-3d8f-4b59-84ca-f9d0dabb675e.png">
 
 # Testing 
+### Screenshots
+
+1.
+ <img width="655" alt="2023-03-16 (5)" src="https://user-images.githubusercontent.com/114485306/225733085-61850f0b-2b47-4f72-be78-00a89dd83ce0.png">
+
+2.
+ <img width="655" alt="2023-03-16 (6)" src="https://user-images.githubusercontent.com/114485306/225733151-ca9260c4-eba2-4374-a8dd-ae029b747425.png">
+
 
 # Evaluation
