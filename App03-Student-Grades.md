@@ -1,4 +1,4 @@
-# App03 Student Grades
+# App03: Student Grades
 
 # Description
 This application allows users to input values to make a list of ten students. The application ask user to enter the name and marks of the students to convert those marks into corresponding grades and display a list including name and grades.
@@ -31,4 +31,4 @@ This application allows users to input values to make a list of ten students. Th
 2. Make a mobile app. 
 3. Create a code for displaying pie chart.
 4. Test with unit testing.
-5.  
+5. Creating a grade profile.
