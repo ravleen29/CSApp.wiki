@@ -27,3 +27,8 @@ This application allows users to input values to make a list of ten students. Th
 
 
 # Evaluation
+1. Improve the application style.
+2. Make a mobile app. 
+3. Create a code for displaying pie chart.
+4. Test with unit testing.
+5.  
