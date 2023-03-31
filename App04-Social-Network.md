@@ -9,7 +9,10 @@ This applications allows user to post messages, pictures with caption  and comme
 4. Inheritance was used.
 
 # UML design 
-  1. Class Diagram:
+  1. Use case Diagram
+![App04 uml](https://user-images.githubusercontent.com/114485306/229102857-20eaf46b-026a-4d56-8447-f395ffbf9134.jpg)
+
+2. Class Diagram:
 <img width="568" alt="Screenshot 2023-03-31 103129" src="https://user-images.githubusercontent.com/114485306/229085063-241390cd-f681-407d-86b6-e75eb876a44f.png">
 
 
